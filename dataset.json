@@ -1,0 +1,4718 @@
+{
+  "train": [
+    {
+      "path": "train_norm\\norm_1.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_10.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_100.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_101.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_102.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_103.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_104.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_105.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_106.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_107.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_108.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_109.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_11.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_110.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_111.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_112.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_113.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_114.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_115.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_116.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_117.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_118.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_119.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_12.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_120.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_121.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_122.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_123.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_124.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_125.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_126.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_127.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_128.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_129.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_13.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_130.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_131.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_132.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_133.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_134.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_135.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_136.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_137.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_138.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_139.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_14.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_140.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_141.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_142.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_143.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_144.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_145.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_146.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_147.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_148.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_149.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_15.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_150.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_151.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_152.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_153.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_154.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_155.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_156.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_157.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_158.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_159.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_16.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_160.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_161.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_162.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_163.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_164.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_165.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_166.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_167.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_168.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_169.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_17.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_170.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_171.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_172.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_173.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_174.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_175.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_176.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_177.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_178.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_179.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_18.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_180.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_181.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_182.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_183.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_184.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_185.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_186.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_187.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_188.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_189.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_19.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_190.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_191.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_192.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_193.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_194.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_195.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_196.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_197.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_198.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_199.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_2.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_20.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_200.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_201.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_202.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_203.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_204.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_205.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_206.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_207.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_208.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_209.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_21.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_210.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_211.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_212.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_213.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_214.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_215.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_216.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_217.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_218.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_219.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_22.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_220.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_221.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_222.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_223.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_224.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_225.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_226.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_227.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_228.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_229.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_23.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_230.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_231.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_232.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_233.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_234.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_235.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_236.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_237.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_238.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_239.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_24.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_240.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_241.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_242.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_243.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_244.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_245.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_246.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_247.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_248.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_249.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_25.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_250.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_251.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_252.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_253.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_254.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_255.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_256.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_257.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_258.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_259.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_26.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_260.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_261.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_262.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_263.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_264.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_265.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_266.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_267.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_268.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_269.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_27.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_270.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_271.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_272.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_273.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_274.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_275.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_276.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_277.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_278.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_279.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_28.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_280.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_281.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_282.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_283.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_284.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_285.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_286.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_287.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_288.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_289.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_29.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_290.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_291.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_292.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_293.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_294.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_295.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_296.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_297.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_298.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_299.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_3.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_30.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_300.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_301.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_302.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_303.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_304.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_305.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_306.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_307.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_308.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_309.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_31.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_310.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_311.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_312.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_313.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_314.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_315.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_316.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_317.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_318.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_319.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_32.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_320.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_321.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_322.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_323.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_324.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_325.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_326.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_327.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_328.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_329.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_33.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_330.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_331.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_332.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_333.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_334.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_335.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_336.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_337.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_338.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_339.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_34.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_340.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_341.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_342.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_343.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_344.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_345.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_346.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_347.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_348.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_349.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_35.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_350.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_351.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_352.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_353.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_354.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_355.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_356.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_357.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_358.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_359.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_36.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_360.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_361.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_362.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_363.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_364.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_365.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_366.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_367.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_368.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_369.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_37.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_370.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_371.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_372.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_373.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_374.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_375.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_376.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_377.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_378.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_379.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_38.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_380.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_381.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_382.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_383.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_384.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_385.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_386.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_387.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_388.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_389.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_39.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_390.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_391.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_392.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_393.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_394.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_395.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_396.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_397.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_398.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_399.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_4.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_40.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_400.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "train_norm\\norm_401.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_402.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_403.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_404.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_405.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_406.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_407.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_408.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_409.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_41.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_410.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_411.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_412.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_413.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_414.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_415.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_416.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_417.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_418.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_419.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_42.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_420.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_421.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_422.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_423.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_424.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_425.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_426.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_427.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_428.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_429.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_43.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_430.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_431.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_432.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_433.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_434.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_435.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_436.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_437.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_438.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_439.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_44.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_440.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_441.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_442.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_443.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_444.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_445.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_446.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_447.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_448.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_449.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_45.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_450.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_451.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_452.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_453.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_454.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_455.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_456.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_457.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_458.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_459.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_46.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_460.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_461.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_462.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_463.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_464.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_465.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_466.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_467.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_468.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_469.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_47.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_470.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_471.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_472.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_473.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_474.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_475.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_476.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_477.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_478.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_479.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_48.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_480.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_481.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_482.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_483.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_484.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_485.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_486.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_487.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_488.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_489.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_49.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_490.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_491.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_492.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_493.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_494.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_495.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_496.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_497.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_498.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_499.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_5.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_50.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_500.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_501.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_502.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_503.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_504.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_505.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_506.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_507.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_508.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_509.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_51.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_510.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_511.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_512.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_513.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_514.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_515.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_516.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_517.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_518.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_519.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_52.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_520.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_521.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_522.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_523.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_524.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_525.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_526.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_527.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_528.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_529.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_53.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_530.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_531.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_532.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_533.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_534.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_535.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_536.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_537.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_538.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_539.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_54.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_540.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_541.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_542.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_543.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_544.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_545.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_546.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_547.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_548.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_549.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_55.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_550.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_551.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_552.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_553.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_554.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_555.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_556.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_557.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_558.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_559.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_56.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_560.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_561.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_562.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_563.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_564.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_565.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_566.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_567.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_568.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_569.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_57.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_570.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_571.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_572.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_573.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_574.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_575.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_576.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_577.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_578.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_579.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_58.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_580.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_581.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_582.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_583.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_584.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_585.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_586.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_587.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_588.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_589.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_59.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_590.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_591.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_592.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_593.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_594.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_595.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_596.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_597.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_598.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_599.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_6.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_60.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_600.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "train_norm\\norm_601.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_602.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_603.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_604.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_605.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_606.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_607.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_608.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_609.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_61.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_610.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_611.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_612.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_613.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_614.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_615.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_616.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_617.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_618.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_619.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_62.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_620.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_621.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_622.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_623.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_624.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_625.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_626.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_627.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_628.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_629.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_63.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_630.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_631.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_632.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_633.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_634.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_635.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_636.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_637.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_638.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_639.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_64.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_640.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_641.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_642.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_643.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_644.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_645.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_646.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_647.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_648.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_649.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_65.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_650.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_651.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_652.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_653.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_654.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_655.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_656.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_657.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_658.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_659.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_66.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_660.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_661.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_662.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_663.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_664.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_665.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_666.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_667.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_668.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_669.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_67.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_670.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_671.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_672.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_673.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_674.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_675.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_676.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_677.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_678.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_679.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_68.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_680.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_681.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_682.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_683.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_684.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_685.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_686.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_687.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_688.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_689.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_69.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_690.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_691.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_692.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_693.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_694.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_695.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_696.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_697.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_698.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_699.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_7.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_70.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_700.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_701.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_702.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_703.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_704.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_705.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_706.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_707.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_708.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_709.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_71.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_710.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_711.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_712.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_713.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_714.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_715.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_716.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_717.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_718.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_719.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_72.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_720.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_721.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_722.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_723.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_724.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_725.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_726.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_727.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_728.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_729.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_73.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_730.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_731.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_732.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_733.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_734.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_735.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_736.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_737.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_738.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_739.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_74.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_740.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_741.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_742.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_743.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_744.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_745.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_746.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_747.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_748.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_749.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_75.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_750.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_751.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_752.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_753.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_754.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_755.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_756.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_757.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_758.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_759.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_76.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_760.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_761.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_762.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_763.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_764.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_765.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_766.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_767.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_768.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_769.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_77.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_770.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_771.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_772.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_773.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_774.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_775.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_776.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_777.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_778.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_779.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_78.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_780.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_781.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_782.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_783.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_784.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_785.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_786.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_787.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_788.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_789.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_79.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_790.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_791.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_792.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_793.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_794.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_795.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_796.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_797.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_798.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_799.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_8.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_80.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_800.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "train_norm\\norm_81.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_82.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_83.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_84.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_85.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_86.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_87.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_88.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_89.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_9.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_90.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_91.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_92.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_93.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_94.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_95.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_96.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_97.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_98.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "train_norm\\norm_99.png",
+      "label": 0,
+      "class": "A"
+    }
+  ],
+  "test": [
+    {
+      "path": "test_norm\\norm_1.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_10.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_100.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_101.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_102.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_103.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_104.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_105.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_106.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_107.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_108.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_109.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_11.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_110.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_111.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_112.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_113.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_114.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_115.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_116.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_117.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_118.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_119.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_12.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_120.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_121.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_122.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_123.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_124.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_125.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_126.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_127.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_128.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_129.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_13.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_130.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_131.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_132.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_133.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_134.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_135.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_136.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_137.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_138.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_139.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_14.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_140.png",
+      "label": 3,
+      "class": "W"
+    },
+    {
+      "path": "test_norm\\norm_15.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_16.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_17.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_18.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_19.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_2.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_20.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_21.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_22.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_23.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_24.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_25.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_26.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_27.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_28.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_29.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_3.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_30.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_31.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_32.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_33.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_34.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_35.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_36.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_37.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_38.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_39.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_4.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_40.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_41.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_42.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_43.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_44.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_45.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_46.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_47.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_48.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_49.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_5.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_50.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_51.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_52.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_53.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_54.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_55.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_56.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_57.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_58.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_59.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_6.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_60.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_61.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_62.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_63.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_64.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_65.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_66.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_67.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_68.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_69.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_7.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_70.png",
+      "label": 1,
+      "class": "D"
+    },
+    {
+      "path": "test_norm\\norm_71.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_72.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_73.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_74.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_75.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_76.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_77.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_78.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_79.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_8.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_80.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_81.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_82.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_83.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_84.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_85.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_86.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_87.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_88.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_89.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_9.png",
+      "label": 0,
+      "class": "A"
+    },
+    {
+      "path": "test_norm\\norm_90.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_91.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_92.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_93.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_94.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_95.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_96.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_97.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_98.png",
+      "label": 2,
+      "class": "S"
+    },
+    {
+      "path": "test_norm\\norm_99.png",
+      "label": 2,
+      "class": "S"
+    }
+  ],
+  "classes": [
+    "A",
+    "D",
+    "S",
+    "W"
+  ],
+  "class_mapping": {
+    "0": "A",
+    "1": "D",
+    "2": "S",
+    "3": "W"
+  }
+}

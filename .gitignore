@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+# Models and results
+var/
+wheels/
+*.egg-info/
+training_history.json
+test_results.png
+training_history.png
+.installed.cfg
+*.egg
+*.csv
+
+!dataset.json
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Models
+*.h5
+*.pkl
+*.pth
+
+# Data
+*.xlsx
+!path_tag-fix.xlsx
+Screenshot_3.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+# AntiCaptcha-Majestic main package
+
