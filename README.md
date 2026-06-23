@@ -1,29 +1,35 @@
 # AntiCaptcha Classifier
 
-Распознавание капчи. 4 класса: A, D, S, W.
+CNN-based image classifier that recognizes CAPTCHA types across 4 classes (A, D, S, W). Built as a demo for automated CAPTCHA bypass pipelines.
 
-## Запуск
+## How It Works
+
+1. `create_dataset.py` — builds a labeled dataset from raw images
+2. `main.py` — trains the CNN model and saves weights
+3. `visualize.py` — plots training curves and confusion matrix
+
+## Stack
+
+`Python` `TensorFlow / Keras` `NumPy` `Matplotlib` `scikit-learn`
+
+## Quick Start
 
 ```bash
+git clone https://github.com/naurner/AntiCaptcha-Majestic-demo
+cd AntiCaptcha-Majestic-demo
 pip install -r requirements.txt
-python create_dataset.py
-python main.py
-python visualize.py
+
+python create_dataset.py   # prepare data
+python main.py             # train model
+python visualize.py        # inspect results
 ```
 
-## Файлы
+## Classes
 
-- `create_dataset.py` - создаёт dataset.json
-- `main.py` - обучает модель
-- `visualize.py` - показывает результаты
-
-## Результат
-
-После обучения:
-- `captcha_model.h5` - модель
-- `test_results.png` - предсказания
-- `training_history.png` - графики
-
-Точность ~95% за 5-7 эпох.
-
+| Label | Description |
+|-------|-------------|
+| A     | Type A CAPTCHA |
+| D     | Type D CAPTCHA |
+| S     | Type S CAPTCHA |
+| W     | Type W CAPTCHA |
 
